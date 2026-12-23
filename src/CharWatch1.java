@@ -7,15 +7,13 @@ public class CharWatch1 {
         char c1 = sc.next().charAt(0);
         char c2 = sc.next().charAt(0);
         char c3 = sc.next().charAt(0);
-
         int[] counts = new int[4];
         /*
         0 = ตัวอักษรที่ 1 (c1)
-        1 = ตัวอักษรที่ 1 (c2)
-        2 = ตัวอักษรที่ 1 (c3)
+        1 = ตัวอักษรที่ 2 (c2)
+        2 = ตัวอักษรที่ 3 (c3)
         3 = ผิดพลาด
         */
-
         String text = sc.next();
         int N = sc.nextInt();
         for (int n = 0; n < N; n++) {
